@@ -3,26 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>To-Do List</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
     <div class="todo-container">
       <header>
-        <h1>To-Do List</h1>
+        <h1>To-Do List App</h1>
       </header>
+
       <form class="todo-form">
-        <input type="text" id="todo-input" placeholder="To-do" />
+        <input
+          type="text"
+          id="todo-input"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+        />
         <input type="date" id="todo-date" />
-        <button type="submit">Tambah</button>
+        <button type="submit">Add</button>
       </form>
+
       <div class="todo-actions">
-        <button>Semua</button>
-        <button>Belum Selesai</button>
-        <button>Selesai</button>
+        <button id="filter-all" class="active">All</button>
+        <button id="filter-active">Not Started</button>
+        <button id="filter-completed">Done</button>
       </div>
+
       <ul class="todo-list"></ul>
     </div>
-    <script src="script.js"></script>
+
+    <script src="/js/script.js"></script>
   </body>
 </html>
