@@ -1,0 +1,86 @@
+/* CSS Reset Sederhana & Font Dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  /* Kita akan gunakan Flexbox untuk menengahkan konten */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.todo-container {
+  background-color: #f4f4f4;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 100%;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.todo-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.todo-form input {
+  border: 1px sodid #ddd;
+}
+
+.todo-form #todo-input {
+  flex-grow: 1;
+}
+
+.todo-form button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.todo-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.todo-actions button {
+  background: none;
+  border: 1px solid #ddd;
+  color: #555;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: background-colo 0.3, color 0.3s;
+}
+
+.todo-actions button:hover {
+  background-color: #f0f0f0;
+  color: #111;
+}
+
+.todo-list {
+  list-style-type: none;
+}
+
+.todo-item.completed {
+  text-decoration: line-through;
+  color: #aaa;
+}

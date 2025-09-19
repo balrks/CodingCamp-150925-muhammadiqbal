@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <header>
+        <h1>To-Do List</h1>
+      </header>
+      <form class="todo-form">
+        <input type="text" id="todo-input" placeholder="To-do" />
+        <input type="date" id="todo-date" />
+        <button type="submit">Tambah</button>
+      </form>
+      <div class="todo-actions">
+        <button>Semua</button>
+        <button>Belum Selesai</button>
+        <button>Selesai</button>
+      </div>
+      <ul class="todo-list"></ul>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
